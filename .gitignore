@@ -1,0 +1,18 @@
+# Only source code, Excel/CSV sheets and PDFs are kept in this repo.
+*
+!*/
+!*.py
+!*.csv
+!*.xlsx
+!*.xls
+!*.pdf
+!.gitignore
+
+# Large folders: datasets, checkpoints, results and outputs stay local.
+dataset/
+data/
+checkpoints/
+Results/
+denoised_output*/
+__pycache__/
+.vscode/
